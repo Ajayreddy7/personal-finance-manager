@@ -1,0 +1,221 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.App {
+  max-width: 1000px;
+  margin: 20px auto;
+  background: #ffffff;
+  padding: 20px 20px 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.top-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.goal-box {
+  flex: 1;
+  min-width: 220px;
+  background: #f7f7ff;
+  border-radius: 6px;
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.goal-box input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.goal-note {
+  font-size: 12px;
+  color: #777;
+  margin-top: 5px;
+}
+
+.form {
+  flex: 1.5;
+  min-width: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.form h3 {
+  margin: 0 0 5px 0;
+}
+
+.form input,
+.form select,
+.form button {
+  padding: 8px;
+  font-size: 14px;
+}
+
+.form button {
+  margin-top: 4px;
+  background: #007bff;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.form button:hover {
+  background: #0056b3;
+}
+
+.filter {
+  width: 100%;
+  padding: 8px;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.card {
+  padding: 10px;
+  border-radius: 6px;
+  color: #ffffff;
+}
+
+.card.income {
+  background: #28a745;
+}
+
+.card.expense {
+  background: #dc3545;
+}
+
+.card.balance {
+  background: #17a2b8;
+}
+
+.card.goal {
+  background: #6f42c1;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: #ffffff33;
+  border-radius: 5px;
+  margin: 5px 0 3px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #ffc107;
+}
+
+.list {
+  margin-top: 10px;
+}
+
+.list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.list th,
+.list td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  font-size: 14px;
+  text-align: left;
+}
+
+.list th {
+  background: #f0f0f0;
+}
+
+.income {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.expense {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+.delete-btn {
+  background: #dc3545;
+  color: #ffffff;
+  border: none;
+  padding: 4px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.delete-btn:hover {
+  background: #b52a37;
+}
+
+.empty {
+  color: #777;
+  font-style: italic;
+}
+
+.chart {
+  margin: 20px 0;
+}
+
+.chart-bars {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.chart-bar {
+  flex: 1;
+  text-align: center;
+}
+
+.chart-bar-inner {
+  background: #17a2b8;
+  border-radius: 4px 4px 0 0;
+  position: relative;
+}
+
+.chart-bar-value {
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 10px;
+  color: #ffffff;
+}
+
+.chart-bar-label {
+  margin-top: 4px;
+  font-size: 12px;
+}
